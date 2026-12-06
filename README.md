@@ -6,7 +6,7 @@
 
 ## Overview
 
-This repository contains a **Traffic Light Controller** ASIC design developed for **Tiny Tapeout** (1×1 tile, SKY130A PDK). The core logic is implemented in Verilog (`src/project.v`) as a synchronous **7-state Moore Finite State Machine (FSM)** running at **10 MHz**, controlling a two-road intersection (Main Road and Side Road) with an integrated pedestrian crossing.
+This repository contains a **Traffic Light Controller** ASIC design developed for **Tiny Tapeout** (1×1 tile, GF180MCU PDK `gf180mcuD`, shuttle TTGF26c). The core logic is implemented in Verilog (`src/project.v`) as a synchronous **7-state Moore Finite State Machine (FSM)** running at **10 MHz**, controlling a two-road intersection (Main Road and Side Road) with an integrated pedestrian crossing.
 
 ## Key Features
 
