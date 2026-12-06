@@ -1,0 +1,522 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.70 (git sha1 28ba3cb92, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `builds/traffic-light/signoff/safety/gl.ys' --
+
+1. Executing Liberty frontend: /foss/designs/DUTh_TTGF26c_students/shared/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/lib/gf180mcu_fd_sc_mcu7t5v0__tt_025C_3v30.lib
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtn_1 with missing function on output IQ3.
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtn_2 with missing function on output IQ3.
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtn_4 with missing function on output IQ3.
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtp_1 with missing function on output IQ2.
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtp_2 with missing function on output IQ2.
+Ignoring cell gf180mcu_fd_sc_mcu7t5v0__icgtp_4 with missing function on output IQ2.
+Imported 223 cell types from liberty file.
+<suppressed ~24 debug messages>
+
+2. Executing Verilog-2005 frontend: /foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/runs/wokwi/final/nl/tt_um_traffic_light.nl.v
+Parsing Verilog input from `/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/runs/wokwi/final/nl/tt_um_traffic_light.nl.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_traffic_light'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /foss/designs/DUTh_TTGF26c_students/builds/traffic-light/signoff/safety/wrap.v
+Parsing Verilog input from `/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/signoff/safety/wrap.v' to AST representation.
+Generating RTLIL representation for module `\safety_wrap'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \safety_wrap
+Used module:     \tt_um_traffic_light
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_3
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__tieh
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__tiel
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dlyb_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_16
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__xor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai21_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai32_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor2_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai31_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__mux2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai211_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi211_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__or4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand3_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__inv_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and3_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__or2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi21_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__filltie
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__endcap
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_64
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fill_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fill_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+
+4.2. Analyzing design hierarchy..
+Top module:  \safety_wrap
+Used module:     \tt_um_traffic_light
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_3
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__tieh
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__tiel
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__buf_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dlyb_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkbuf_16
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__dffrnq_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai21_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__xor2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and3_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai21_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai32_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nor2_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai31_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__mux2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__oai211_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi211_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__or4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand3_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__inv_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and3_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__or2_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and2_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__nand4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__and4_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__aoi21_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__filltie
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__endcap
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_64
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_4
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fill_1
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fill_2
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_8
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_32
+Used module:         \gf180mcu_fd_sc_mcu7t5v0__fillcap_16
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xor3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xor3_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xor3_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xor2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xor2_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xnor3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xnor3_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xnor3_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xnor2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__xnor2_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffrnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__sdffq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or4_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or4_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or3_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or3_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__or2_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai222_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai222_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai222_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai221_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai221_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai221_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai211_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai211_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai33_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai33_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai33_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai32_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai32_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai31_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai31_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai22_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai22_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai22_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__oai21_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor4_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor4_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor4_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor3_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nor2_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nand4_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nand4_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nand3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__nand2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__mux4_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__mux4_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__mux4_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__mux2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__mux2_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latrnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__latq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_3'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__invz_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_20'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_3'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__inv_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__hold'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__fill_64'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__fill_32'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__fill_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__fill_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__fill_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyd_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyd_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyd_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyc_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyc_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyc_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyb_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlyb_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlya_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlya_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dlya_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffrsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffrsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffrsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrsnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnrnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnq_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnq_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__dffnq_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_20'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_3'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkinv_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkbuf_20'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkbuf_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkbuf_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkbuf_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__clkbuf_3'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_3'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__bufz_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__buf_20'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__buf_16'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__buf_12'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__buf_8'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__buf_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi222_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi222_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi222_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi221_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi221_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi221_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi211_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi22_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi22_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi22_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__aoi21_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__antenna'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__and4_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__and4_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__and3_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__and2_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__and2_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addh_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addh_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addh_1'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addf_4'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addf_2'.
+Removing unused module `\gf180mcu_fd_sc_mcu7t5v0__addf_1'.
+Removed 174 unused modules.
+
+5. Executing PROC pass (convert processes to netlists).
+
+5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+5.4. Executing PROC_INIT pass (extract init attributes).
+
+5.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__oai21_1.
+Optimizing module safety_wrap.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__mux2_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__clkbuf_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__clkbuf_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__xnor2_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__tiel.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__oai32_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__tieh.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__inv_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nor3_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__dffrnq_4.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__dffrnq_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__dffrnq_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nor2_4.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__filltie.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fillcap_64.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__buf_3.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__buf_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__buf_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fillcap_32.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fillcap_16.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fillcap_8.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fillcap_4.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__or2_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nor2_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__aoi211_4.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__oai31_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__aoi211_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__xor2_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nand4_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fill_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__fill_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__aoi21_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__aoi21_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__endcap.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__oai211_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nand3_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__and4_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nand3_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__and3_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__and3_1.
+Optimizing module tt_um_traffic_light.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nand2_2.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__and2_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__nand2_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__oai21_4.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__clkinv_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__or4_1.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__clkbuf_16.
+Optimizing module gf180mcu_fd_sc_mcu7t5v0__dlyb_1.
+
+6. Executing FLATTEN pass (flatten design).
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__oai21_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__mux2_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__clkbuf_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__clkbuf_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__xnor2_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__tiel.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__oai32_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__tieh.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__inv_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nor3_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__dffrnq_4.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__dffrnq_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__dffrnq_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nor2_4.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__filltie.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fillcap_64.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__buf_3.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__buf_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__buf_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fillcap_32.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fillcap_16.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fillcap_8.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fillcap_4.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__or2_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nor2_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__aoi211_4.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__oai31_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__aoi211_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__xor2_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nand4_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fill_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__fill_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__aoi21_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__aoi21_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__endcap.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__oai211_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nand3_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__and4_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nand3_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__and3_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__and3_1.
+Deleting now unused module tt_um_traffic_light.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nand2_2.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__and2_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__nand2_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__oai21_4.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__clkinv_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__or4_1.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__clkbuf_16.
+Deleting now unused module gf180mcu_fd_sc_mcu7t5v0__dlyb_1.
+<suppressed ~1591 debug messages>
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \safety_wrap..
+Removed 64 unused cells and 200 unused wires.
+<suppressed ~97 debug messages>
+
+8. Executing ASYNC2SYNC pass.
+Replacing safety_wrap.$flatten\dut.\_262_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_262_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._262_.D, Q=\dut._262_.IQ1
+Replacing safety_wrap.$flatten\dut.\_263_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_263_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._263_.D, Q=\dut._263_.IQ1
+Replacing safety_wrap.$flatten\dut.\_264_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_264_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._264_.D, Q=\dut._264_.IQ1
+Replacing safety_wrap.$flatten\dut.\_265_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_265_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._265_.D, Q=\dut._265_.IQ1
+Replacing safety_wrap.$flatten\dut.\_266_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_266_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._266_.D, Q=\dut._266_.IQ1
+Replacing safety_wrap.$flatten\dut.\_267_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_267_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._267_.D, Q=\dut._267_.IQ1
+Replacing safety_wrap.$flatten\dut.\_268_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_268_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._268_.D, Q=\dut._268_.IQ1
+Replacing safety_wrap.$flatten\dut.\_269_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_269_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._269_.D, Q=\dut._269_.IQ1
+Replacing safety_wrap.$flatten\dut.\_270_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_270_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._270_.D, Q=\dut._270_.IQ1
+Replacing safety_wrap.$flatten\dut.\_271_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_271_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._271_.D, Q=\dut._271_.IQ1
+Replacing safety_wrap.$flatten\dut.\_272_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_272_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._272_.D, Q=\dut._272_.IQ1
+Replacing safety_wrap.$flatten\dut.\_273_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_273_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._273_.D, Q=\dut._273_.IQ1
+Replacing safety_wrap.$flatten\dut.\_274_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_274_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._274_.D, Q=\dut._274_.IQ1
+Replacing safety_wrap.$flatten\dut.\_275_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_275_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._275_.D, Q=\dut._275_.IQ1
+Replacing safety_wrap.$flatten\dut.\_276_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_276_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._276_.D, Q=\dut._276_.IQ1
+Replacing safety_wrap.$flatten\dut.\_277_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_277_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._277_.D, Q=\dut._277_.IQ1
+Replacing safety_wrap.$flatten\dut.\_278_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_278_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._278_.D, Q=\dut._278_.IQ1
+Replacing safety_wrap.$flatten\dut.\_279_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_279_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._279_.D, Q=\dut._279_.IQ1
+Replacing safety_wrap.$flatten\dut.\_280_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_280_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._280_.D, Q=\dut._280_.IQ1
+Replacing safety_wrap.$flatten\dut.\_281_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_281_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._281_.D, Q=\dut._281_.IQ1
+Replacing safety_wrap.$flatten\dut.\_282_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_282_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._282_.D, Q=\dut._282_.IQ1
+Replacing safety_wrap.$flatten\dut.\_283_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_283_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._283_.D, Q=\dut._283_.IQ1
+Replacing safety_wrap.$flatten\dut.\_284_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_284_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._284_.D, Q=\dut._284_.IQ1
+Replacing safety_wrap.$flatten\dut.\_285_.$auto$liberty.cc:242:create_ff$895 ($_DFF_PP0_): ARST=$flatten\dut.\_285_.$auto$rtlil.cc:3483:NotGate$894, D=\dut._285_.D, Q=\dut._285_.IQ1
+Replacing safety_wrap.$flatten\dut.\_286_.$auto$liberty.cc:242:create_ff$901 ($_DFF_PP0_): ARST=$flatten\dut.\_286_.$auto$rtlil.cc:3483:NotGate$900, D=\dut._286_.D, Q=\dut._286_.IQ1
+Replacing safety_wrap.$flatten\dut.\_287_.$auto$liberty.cc:242:create_ff$901 ($_DFF_PP0_): ARST=$flatten\dut.\_287_.$auto$rtlil.cc:3483:NotGate$900, D=\dut._287_.D, Q=\dut._287_.IQ1
+Replacing safety_wrap.$flatten\dut.\_288_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_288_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._288_.D, Q=\dut._288_.IQ1
+Replacing safety_wrap.$flatten\dut.\_289_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_289_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._289_.D, Q=\dut._289_.IQ1
+Replacing safety_wrap.$flatten\dut.\_290_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_290_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._290_.D, Q=\dut._290_.IQ1
+Replacing safety_wrap.$flatten\dut.\_291_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_291_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._291_.D, Q=\dut._291_.IQ1
+Replacing safety_wrap.$flatten\dut.\_292_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_292_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._292_.D, Q=\dut._292_.IQ1
+Replacing safety_wrap.$flatten\dut.\_293_.$auto$liberty.cc:242:create_ff$889 ($_DFF_PP0_): ARST=$flatten\dut.\_293_.$auto$rtlil.cc:3483:NotGate$888, D=\dut._293_.D, Q=\dut._293_.IQ1
+
+9. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+10. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up time step 1:
+Final constraint equation: { } = { }
+Imported 2263 cells to SAT database.
+No constraints for initial state found.
+
+Import proof-constraint: \bad = 1'0
+Final proof equation: \bad = 1'0
+Import show expression: \rst_n
+Import show expression: \clk
+Import show expression: \ena
+Import show expression: \uio_in
+Import show expression: \ui_in
+
+Solving problem with 3053 variables and 7730 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: d1731007ad, time: 0.09s, user: 0.09s, system: 0.01s, MEM: 47.55 MB peak
+Yosys 0.70 (git sha1 28ba3cb92, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 50% 2x read_liberty (0 sec), 21% 4x read_verilog (0 sec), ...

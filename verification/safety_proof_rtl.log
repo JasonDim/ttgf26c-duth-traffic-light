@@ -1,0 +1,151 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.70 (git sha1 28ba3cb92, Release, GNU /usr/bin/c++ 13.3.0)
+
+-- Executing script file `builds/traffic-light/signoff/safety/rtl.ys' --
+
+1. Executing Verilog-2005 frontend: /foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v
+Parsing Verilog input from `/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v' to AST representation.
+Generating RTLIL representation for module `\tt_um_traffic_light'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /foss/designs/DUTh_TTGF26c_students/builds/traffic-light/signoff/safety/wrap.v
+Parsing Verilog input from `/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/signoff/safety/wrap.v' to AST representation.
+Generating RTLIL representation for module `\safety_wrap'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \safety_wrap
+Used module:     \tt_um_traffic_light
+
+3.2. Analyzing design hierarchy..
+Top module:  \safety_wrap
+Used module:     \tt_um_traffic_light
+Removed 0 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:157$27 in module tt_um_traffic_light.
+Marked 12 switch rules as full_case in process $proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6 in module tt_um_traffic_light.
+Marked 1 switch rules as full_case in process $proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:41$1 in module tt_um_traffic_light.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 2 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~17 debug messages>
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:157$27'.
+     1/3: $3\uo_out_reg[7:0]
+     2/3: $2\uo_out_reg[7:0]
+     3/3: $1\uo_out_reg[7:0]
+Creating decoders for process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+     1/5: $0\presc_cnt[22:0]
+     2/5: $0\blink[0:0]
+     3/5: $0\ped_latched[0:0]
+     4/5: $0\tick_cnt[3:0]
+     5/5: $0\state[2:0]
+Creating decoders for process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:41$1'.
+     1/1: $1\tick[0:0]
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tt_um_traffic_light.\uo_out_reg' from process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:157$27'.
+No latch inferred for signal `\tt_um_traffic_light.\tick' from process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:41$1'.
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tt_um_traffic_light.\presc_cnt' using process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+  created $adff cell `$procdff$151' with positive edge clock and positive level reset.
+Creating register for signal `\tt_um_traffic_light.\state' using process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+  created $adff cell `$procdff$156' with positive edge clock and positive level reset.
+Creating register for signal `\tt_um_traffic_light.\tick_cnt' using process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+  created $adff cell `$procdff$161' with positive edge clock and positive level reset.
+Creating register for signal `\tt_um_traffic_light.\ped_latched' using process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+  created $adff cell `$procdff$166' with positive edge clock and positive level reset.
+Creating register for signal `\tt_um_traffic_light.\blink' using process `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+  created $adff cell `$procdff$171' with positive edge clock and positive level reset.
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:157$27'.
+Removing empty process `tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:157$27'.
+Found and cleaned up 13 empty switches in `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+Removing empty process `tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:53$6'.
+Found and cleaned up 1 empty switch in `\tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:41$1'.
+Removing empty process `tt_um_traffic_light.$proc$/foss/designs/DUTh_TTGF26c_students/builds/traffic-light/final/harden/src/project.v:41$1'.
+Cleaned up 17 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module safety_wrap.
+Optimizing module tt_um_traffic_light.
+<suppressed ~15 debug messages>
+
+5. Executing FLATTEN pass (flatten design).
+Deleting now unused module tt_um_traffic_light.
+<suppressed ~1 debug messages>
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \safety_wrap..
+Removed 6 unused cells and 52 unused wires.
+<suppressed ~7 debug messages>
+
+7. Executing ASYNC2SYNC pass.
+Replacing safety_wrap.$flatten\dut.$procdff$171 ($adff): ARST=\rst_n, D=$flatten\dut.$0\blink[0:0], Q=\dut.blink
+Replacing safety_wrap.$flatten\dut.$procdff$151 ($adff): ARST=\rst_n, D=$flatten\dut.$0\presc_cnt[22:0], Q=\dut.presc_cnt
+Replacing safety_wrap.$flatten\dut.$procdff$166 ($adff): ARST=\rst_n, D=$flatten\dut.$0\ped_latched[0:0], Q=\dut.ped_latched
+Replacing safety_wrap.$flatten\dut.$procdff$156 ($adff): ARST=\rst_n, D=$flatten\dut.$0\state[2:0], Q=\dut.state
+Replacing safety_wrap.$flatten\dut.$procdff$161 ($adff): ARST=\rst_n, D=$flatten\dut.$0\tick_cnt[3:0], Q=\dut.tick_cnt
+
+8. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+9. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up time step 1:
+Final constraint equation: { } = { }
+Imported 106 cells to SAT database.
+No constraints for initial state found.
+
+Import proof-constraint: \bad = 1'0
+Final proof equation: \bad = 1'0
+Import show expression: \rst_n
+Import show expression: \clk
+Import show expression: \ena
+Import show expression: \uio_in
+Import show expression: \ui_in
+
+Solving problem with 2169 variables and 5787 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: 8f878c183e, time: 0.02s, user: 0.03s, system: 0.00s, MEM: 40.50 MB peak
+Yosys 0.70 (git sha1 28ba3cb92, Release, GNU /usr/bin/c++ 13.3.0)
+Time spent: 53% 1x sat (0 sec), 26% 4x read_verilog (0 sec), ...
