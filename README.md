@@ -1,23 +1,23 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg)
 
-# Traffic Light Controller (`tt_um_traffic_light`)
+# Traffic Light Controller
 
-> ## Original student project: GF180MCU adaptation
-> This project was originally designed and developed by **MANOUSOGIORGAKIS ASTERIOS, PETKARIS MILTIADIS, POURSANIDIS IOANNIS, NIKOLAOS SIKALIDIS, IOANNIS STAMPOULIS, TSAKPINIS CHRISTOS** as part of the Integrated Circuit Design
-> course at Democritus University of Thrace, Greece.
->
-> The original design and intellectual contributions belong to the credited student authors.
->
-> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
-> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
->
-> The original student RTL has been preserved without functional modifications.
->
-> **Original repository: [miltospetkaris/traffic-light](https://github.com/miltospetkaris/traffic-light)** (the students' original academic work). This repository is a
-> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
->
-> GF180 operating frequency: **10 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+Synchronous 2-way traffic light controller with pedestrian crossing, emergency all-red override, night flashing mode, and selectable prescaler.
 
+- **Contributors:** MANOUSOGIORGAKIS ASTERIOS, PETKARIS MILTIADIS, POURSANIDIS IOANNIS, NIKOLAOS SIKALIDIS, IOANNIS STAMPOULIS, TSAKPINIS CHRISTOS (original repository: [@miltospetkaris](https://github.com/miltospetkaris))
+- **Top module:** `tt_um_traffic_light`
+- **Technology:** GF180MCU (`gf180mcuD`)
+- **Shuttle:** Tiny Tapeout TTGF26c
+- **Tiles:** 1x1
+- **Clock:** 10 MHz
+- **Documentation:** [docs/info.md](docs/info.md)
+- **3D viewer:** https://jasondim.github.io/ttgf26c-duth-traffic-light/
+- **GF180 verification:** [verification/](verification/README.md)
+- **Original repository:** [miltospetkaris/traffic-light](https://github.com/miltospetkaris/traffic-light)
+
+*Historical note:* the technical report in `docs/` (`.docx`) describes the original SKY130 implementation. The final GF180MCU results are in [verification/](verification/README.md).
+
+---
 
 - [Read the full project documentation](docs/info.md)
 
